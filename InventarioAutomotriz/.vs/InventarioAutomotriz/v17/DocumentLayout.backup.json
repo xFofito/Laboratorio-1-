@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{512B9825-8467-4419-BF25-4958F69C979A}|Vehiculos.API\\Vehiculos.API.csproj|c:\\users\\sebastian\\onedrive - universidad internacional de las am\u00E9ricas (uia)\\uia\\topicos avanzados de programaci\u00F3n\\concesionario lab 01\\inventarioautomotriz\\vehiculos.api\\controllers\\vehiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{512B9825-8467-4419-BF25-4958F69C979A}|Vehiculos.API\\Vehiculos.API.csproj|solutionrelative:vehiculos.api\\controllers\\vehiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0846CB0-3068-483F-9E79-AA55A91763E3}|Vehiculos.DataAccess\\Vehiculos.DataAccess.csproj|c:\\users\\sebastian\\onedrive - universidad internacional de las am\u00E9ricas (uia)\\uia\\topicos avanzados de programaci\u00F3n\\concesionario lab 01\\inventarioautomotriz\\vehiculos.dataaccess\\vehiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0846CB0-3068-483F-9E79-AA55A91763E3}|Vehiculos.DataAccess\\Vehiculos.DataAccess.csproj|solutionrelative:vehiculos.dataaccess\\vehiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{512B9825-8467-4419-BF25-4958F69C979A}|Vehiculos.API\\Vehiculos.API.csproj|c:\\users\\sebastian\\onedrive - universidad internacional de las am\u00E9ricas (uia)\\uia\\topicos avanzados de programaci\u00F3n\\concesionario lab 01\\inventarioautomotriz\\vehiculos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{512B9825-8467-4419-BF25-4958F69C979A}|Vehiculos.API\\Vehiculos.API.csproj|solutionrelative:vehiculos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C02ECE70-D609-4D83-A238-7CFBD428E1FB}|Vehiculos.Models\\Vehiculos.Models.csproj|c:\\users\\sebastian\\onedrive - universidad internacional de las am\u00E9ricas (uia)\\uia\\topicos avanzados de programaci\u00F3n\\concesionario lab 01\\inventarioautomotriz\\vehiculos.models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C02ECE70-D609-4D83-A238-7CFBD428E1FB}|Vehiculos.Models\\Vehiculos.Models.csproj|solutionrelative:vehiculos.models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0846CB0-3068-483F-9E79-AA55A91763E3}|Vehiculos.DataAccess\\Vehiculos.DataAccess.csproj|c:\\users\\sebastian\\onedrive - universidad internacional de las am\u00E9ricas (uia)\\uia\\topicos avanzados de programaci\u00F3n\\concesionario lab 01\\inventarioautomotriz\\vehiculos.dataaccess\\interfaces\\ivehiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0846CB0-3068-483F-9E79-AA55A91763E3}|Vehiculos.DataAccess\\Vehiculos.DataAccess.csproj|solutionrelative:vehiculos.dataaccess\\interfaces\\ivehiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AB1BED-B653-4A2C-AA70-D5F1359026A8}|Vehiculos.BL\\Vehiculos.BL.csproj|c:\\users\\sebastian\\onedrive - universidad internacional de las am\u00E9ricas (uia)\\uia\\topicos avanzados de programaci\u00F3n\\concesionario lab 01\\inventarioautomotriz\\vehiculos.bl\\vehiculologic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AB1BED-B653-4A2C-AA70-D5F1359026A8}|Vehiculos.BL\\Vehiculos.BL.csproj|solutionrelative:vehiculos.bl\\vehiculologic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VehiculosController.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.API\\Controllers\\VehiculosController.cs",
+              "RelativeDocumentMoniker": "Vehiculos.API\\Controllers\\VehiculosController.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.API\\Controllers\\VehiculosController.cs",
+              "RelativeToolTip": "Vehiculos.API\\Controllers\\VehiculosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:46:32.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.API\\Program.cs",
+              "RelativeDocumentMoniker": "Vehiculos.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.API\\Program.cs",
+              "RelativeToolTip": "Vehiculos.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:42:02.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VehiculoLogic.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.BL\\VehiculoLogic.cs",
+              "RelativeDocumentMoniker": "Vehiculos.BL\\VehiculoLogic.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.BL\\VehiculoLogic.cs",
+              "RelativeToolTip": "Vehiculos.BL\\VehiculoLogic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:35:35.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VehiculoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.DataAccess\\VehiculoRepository.cs",
+              "RelativeDocumentMoniker": "Vehiculos.DataAccess\\VehiculoRepository.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.DataAccess\\VehiculoRepository.cs",
+              "RelativeToolTip": "Vehiculos.DataAccess\\VehiculoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:27:44.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IVehiculoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.DataAccess\\Interfaces\\IVehiculoRepository.cs",
+              "RelativeDocumentMoniker": "Vehiculos.DataAccess\\Interfaces\\IVehiculoRepository.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.DataAccess\\Interfaces\\IVehiculoRepository.cs",
+              "RelativeToolTip": "Vehiculos.DataAccess\\Interfaces\\IVehiculoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:25:21.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.Models\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "Vehiculos.Models\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Am\u00E9ricas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACI\u00D3N\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.Models\\Vehiculo.cs",
+              "RelativeToolTip": "Vehiculos.Models\\Vehiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:19:00.453Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

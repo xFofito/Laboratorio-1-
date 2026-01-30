@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Vehiculos.BL/1.0.0": {
+        "dependencies": {
+          "Vehiculos.DataAccess": "1.0.0",
+          "Vehiculos.Models": "1.0.0"
+        },
+        "runtime": {
+          "Vehiculos.BL.dll": {}
+        }
+      },
+      "Vehiculos.DataAccess/1.0.0": {
+        "dependencies": {
+          "Vehiculos.Models": "1.0.0"
+        },
+        "runtime": {
+          "Vehiculos.DataAccess.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Vehiculos.Models/1.0.0": {
+        "runtime": {
+          "Vehiculos.Models.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Vehiculos.BL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Vehiculos.DataAccess/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Vehiculos.Models/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

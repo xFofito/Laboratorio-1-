@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "Vehiculos.DataAccess/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Vehiculos.Models": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Vehiculos.DataAccess.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Vehiculos.DataAccess.dll": {}
+        }
+      },
+      "Vehiculos.Models/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Vehiculos.Models.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Vehiculos.Models.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Vehiculos.DataAccess/1.0.0": {
+      "type": "project",
+      "path": "../Vehiculos.DataAccess/Vehiculos.DataAccess.csproj",
+      "msbuildProject": "../Vehiculos.DataAccess/Vehiculos.DataAccess.csproj"
+    },
+    "Vehiculos.Models/1.0.0": {
+      "type": "project",
+      "path": "../Vehiculos.Models/Vehiculos.Models.csproj",
+      "msbuildProject": "../Vehiculos.Models/Vehiculos.Models.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "Vehiculos.DataAccess >= 1.0.0",
+      "Vehiculos.Models >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Sebastian\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Américas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACIÓN\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.BL\\Vehiculos.BL.csproj",
+      "projectName": "Vehiculos.BL",
+      "projectPath": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Américas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACIÓN\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.BL\\Vehiculos.BL.csproj",
+      "packagesPath": "C:\\Users\\Sebastian\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Américas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACIÓN\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.BL\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\Sebastian\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Américas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACIÓN\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.DataAccess\\Vehiculos.DataAccess.csproj": {
+              "projectPath": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Américas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACIÓN\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.DataAccess\\Vehiculos.DataAccess.csproj"
+            },
+            "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Américas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACIÓN\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.Models\\Vehiculos.Models.csproj": {
+              "projectPath": "C:\\Users\\Sebastian\\OneDrive - Universidad Internacional de las Américas (UIA)\\UIA\\TOPICOS AVANZADOS DE PROGRAMACIÓN\\Concesionario Lab 01\\InventarioAutomotriz\\Vehiculos.Models\\Vehiculos.Models.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.310/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
